@@ -1,0 +1,6 @@
+# Runtime dependencies (pinned for reproducible builds)
+PySide6-Essentials==6.12.0
+lxml==6.2.1
+pillow==13.0.0
+tzdata==2026.6
+Brotli==1.2.1

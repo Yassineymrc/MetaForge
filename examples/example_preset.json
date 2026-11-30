@@ -1,0 +1,15 @@
+{
+  "metaforge_preset": 1,
+  "name": "Client delivery",
+  "description": "Example: keep the editing-software signature and technical export settings, remove private paths, identifiers, GPS and the editing history, and stamp a copyright notice.",
+  "rules": [
+    { "match": { "value_regex": "([A-Za-z]:[\\/]+Users[\\/]|/Users/[^/\s]+/|/home/[^/\s]+/)" }, "action": "remove" },
+    { "match": { "name": ["xmpMM:DocumentID", "xmpMM:InstanceID", "xmpMM:OriginalDocumentID"] }, "action": "remove" },
+    { "match": { "category": "location" }, "action": "remove" },
+    { "match": { "name": "xmpMM:History" }, "action": "remove" },
+    { "match": { "name": "xmp:CreatorTool" }, "action": "keep" }
+  ],
+  "additions": [
+    { "backend": "xmp", "name": "dc:rights", "value": "(c) 2026 Example Studio. All rights reserved." }
+  ]
+}

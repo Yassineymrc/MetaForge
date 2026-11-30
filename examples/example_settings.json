@@ -1,0 +1,20 @@
+{
+  "theme": "dark",
+  "output_mode": "directory",
+  "output_dir": "D:\Exports\Clean",
+  "preserve_structure": true,
+  "suffix": "_clean",
+  "prefix": "",
+  "overwrite_original": false,
+  "backup_on_overwrite": true,
+  "preserve_fs_times": false,
+  "allow_remux": false,
+  "full_decode_check": true,
+  "decode_check_limit_mb": 300,
+  "keep_failed_output": false,
+  "workers": 2,
+  "scan_subfolders": true,
+  "default_preset": "After Effects Privacy",
+  "history_store_paths": false,
+  "recent_files": []
+}
