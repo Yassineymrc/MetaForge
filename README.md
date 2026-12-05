@@ -76,6 +76,12 @@ Requirements: Windows 10 or 11, 64-bit. About 700 MB of free disk space.
 
 The full manual is in the [user guide](docs/USER_GUIDE.md).
 
+### Create your own preset with Claude
+
+Need a preset of your own, for example "remove my location and phone model but keep the date"? Give
+[this prompt](docs/PRESET_PROMPT.md) to Claude, answer its questions in everyday words, and it writes the preset
+file for you. In MetaForge open **Presets**, click **Import** and choose the file.
+
 ## Main features
 
 * **Deep Inspector** - a read-only view of every field, the internal structure of the file, the raw XMP text
