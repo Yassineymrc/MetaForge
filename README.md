@@ -82,6 +82,10 @@ Need a preset of your own, for example "remove my location and phone model but k
 [this prompt](docs/PRESET_PROMPT.md) to Claude, answer its questions in everyday words, and it writes the preset
 file for you. In MetaForge open **Presets**, click **Import** and choose the file.
 
+Using **Claude Code on Windows**? Paste [this one prompt](docs/CLAUDE_SETUP_PROMPT.md) instead: Claude downloads
+MetaForge from this release page, checks the download, installs it, asks you what your preset should do and
+puts the finished preset straight into MetaForge.
+
 ## Main features
 
 * **Deep Inspector** - a read-only view of every field, the internal structure of the file, the raw XMP text
